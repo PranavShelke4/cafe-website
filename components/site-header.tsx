@@ -17,7 +17,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Link href="/" className="group inline-flex items-baseline gap-2">
           <span className="font-serif text-xl font-semibold leading-none text-primary">Tuza Maza Cafe</span>
-          <span className="block h-0.5 w-8 translate-y-1 rounded-full bg-secondary transition-transform duration-200 group-hover:w-10" />
+          {/* <span className="block h-0.5 w-8 translate-y-1 rounded-full bg-secondary transition-transform duration-200 group-hover:w-10" /> */}
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex">
@@ -30,7 +30,7 @@ export function SiteHeader() {
           <Link href="/contact" className={navLink}>
             Contact
           </Link>
-          <DropdownMenu open={open} onOpenChange={setOpen}>
+          {/* <DropdownMenu open={open} onOpenChange={setOpen}>
             <DropdownMenuTrigger
               className={cn(
                 "inline-flex items-center gap-1 text-foreground/80 hover:text-foreground focus:outline-none",
@@ -57,7 +57,7 @@ export function SiteHeader() {
                 <DropdownMenuItem>Cancellation and Refunds</DropdownMenuItem>
               </Link>
             </DropdownMenuContent>
-          </DropdownMenu>
+          </DropdownMenu> */}
         </nav>
 
         <div className="flex items-center gap-2">
@@ -69,9 +69,9 @@ export function SiteHeader() {
               Download App
             </a>
           </Button>
-          <Badge variant="outline" className="hidden md:inline-flex border-secondary text-secondary">
+          {/* <Badge variant="outline" className="hidden md:inline-flex border-secondary text-secondary">
             Coming soon
-          </Badge>
+          </Badge> */}
 
           <Button
             variant="outline"

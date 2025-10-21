@@ -12,16 +12,16 @@ export function SiteFooter() {
             Fresh brews, delicious bites, and seamless ordering via our app.
           </p>
           <div className="mt-4 flex items-center gap-4">
-            {/* Icons as gold accents for contrast on maroon footer */}
+
             <a aria-label="Instagram" href="#" className="text-secondary hover:opacity-80">
               <Instagram className="h-5 w-5" />
             </a>
-            <a aria-label="Facebook" href="#" className="text-secondary hover:opacity-80">
+            {/* <a aria-label="Facebook" href="#" className="text-secondary hover:opacity-80">
               <Facebook className="h-5 w-5" />
             </a>
             <a aria-label="Twitter" href="#" className="text-secondary hover:opacity-80">
               <Twitter className="h-5 w-5" />
-            </a>
+            </a> */}
           </div>
         </div>
 
@@ -57,11 +57,6 @@ export function SiteFooter() {
             <li>
               <Link className={link} href="/legal/privacy">
                 Privacy Policy
-              </Link>
-            </li>
-            <li>
-              <Link className={link} href="/legal/shipping">
-                Shipping Policy
               </Link>
             </li>
             <li>
